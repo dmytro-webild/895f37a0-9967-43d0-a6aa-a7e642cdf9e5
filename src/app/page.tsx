@@ -129,7 +129,7 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           features={[
             {
-              title: "Rare Ingredient Sourcing",              description: "We source precious essences from sustainable fields worldwide — Grasse rose, Madagascan vanilla, and Italian bergamot at their peak.",              imageSrc: "http://img.b2bpic.net/free-photo/organic-cosmetic-product-with-dreamy-aesthetic-fresh-background_23-2151382870.jpg",              imageAlt: "Botanical extraction process"
+              title: "Rare Ingredient Sourcing",              description: "We source precious essences from sustainable fields worldwide — Grasse rose, Madagascan vanilla, and Italian bergamot at their peak.",              imageSrc: "http://img.b2bpic.net/free-photo/organic-cosmetic-product-with-dreamy-aesthetic-fresh-background_23-2151382870.jpg?_wi=1",              imageAlt: "Botanical extraction process"
             },
             {
               title: "Master Perfumers",              description: "Every composition is crafted by world-renowned noses who balance top, heart, and base notes into unforgettable olfactory journeys.",              imageSrc: "http://img.b2bpic.net/free-photo/preparing-utensils-microneedling-procedure_23-2149374097.jpg",              imageAlt: "Laboratory research"
@@ -188,7 +188,7 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           metrics={[
             {
-              id: "1",              value: "92%",              title: "Receive Compliments Daily",              description: "Women report being asked what perfume they're wearing within the first week.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-using-face-roller_23-2148803514.jpg",              imageAlt: "Skin radiance transformation"
+              id: "1",              value: "92%",              title: "Receive Compliments Daily",              description: "Women report being asked what perfume they're wearing within the first week.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-using-face-roller_23-2148803514.jpg?_wi=1",              imageAlt: "Skin radiance transformation"
             },
             {
               id: "2",              value: "87%",              title: "Repurchase Their Scent",              description: "Our customers return for the same fragrance — a true sign of finding your signature.",              imageSrc: "http://img.b2bpic.net/free-photo/scientist-examining-substance-petri-dish-while-conducting-virus-research_181624-1110.jpg",              imageAlt: "Anti-aging results"
@@ -212,10 +212,10 @@ export default function LandingPage() {
               id: "1",              category: "Fragrance Notes",              title: "The Art of Layering Scents for Every Season",              excerpt: "Discover how to combine UMBRA fragrances for a signature scent that evolves with you throughout the day.",              imageSrc: "http://img.b2bpic.net/free-photo/skin-regeneration-product-still-life_23-2151232284.jpg",              imageAlt: "Luxury perfume bottles arranged artfully",              authorName: "Camille Laurent",              authorAvatar: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-osing-street-with-interesting-architecture-background_613910-3354.jpg",              date: "Feb 2026"
             },
             {
-              id: "2",              category: "Behind the Bottle",              title: "From Grasse to Your Vanity: Sourcing Rose Absolute",              excerpt: "A journey through the fields of Provence where our master perfumers hand-select the rarest rose petals.",              imageSrc: "http://img.b2bpic.net/free-photo/organic-cosmetic-product-with-dreamy-aesthetic-fresh-background_23-2151382870.jpg",              imageAlt: "Rose fields in Provence",              authorName: "Elena Vasquez",              authorAvatar: "http://img.b2bpic.net/free-photo/senior-woman-portrait_23-2148891695.jpg",              date: "Jan 2026"
+              id: "2",              category: "Behind the Bottle",              title: "From Grasse to Your Vanity: Sourcing Rose Absolute",              excerpt: "A journey through the fields of Provence where our master perfumers hand-select the rarest rose petals.",              imageSrc: "http://img.b2bpic.net/free-photo/organic-cosmetic-product-with-dreamy-aesthetic-fresh-background_23-2151382870.jpg?_wi=2",              imageAlt: "Rose fields in Provence",              authorName: "Elena Vasquez",              authorAvatar: "http://img.b2bpic.net/free-photo/senior-woman-portrait_23-2148891695.jpg",              date: "Jan 2026"
             },
             {
-              id: "3",              category: "Women of UMBRA",              title: "How Amara Osei Found Her Signature Scent",              excerpt: "The model and entrepreneur shares why Noir Absolu became the fragrance she never leaves the house without.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-using-face-roller_23-2148803514.jpg",              imageAlt: "Amara Osei portrait",              authorName: "Nadia Petrova",              authorAvatar: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-with-wavy-hair-dressed-skirt-light-blouse-white-jacket-sits-chair_197531-33594.jpg",              date: "Jan 2026"
+              id: "3",              category: "Women of UMBRA",              title: "How Amara Osei Found Her Signature Scent",              excerpt: "The model and entrepreneur shares why Noir Absolu became the fragrance she never leaves the house without.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-using-face-roller_23-2148803514.jpg?_wi=2",              imageAlt: "Amara Osei portrait",              authorName: "Nadia Petrova",              authorAvatar: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-with-wavy-hair-dressed-skirt-light-blouse-white-jacket-sits-chair_197531-33594.jpg",              date: "Jan 2026"
             }
           ]}
           animationType="slide-up"
