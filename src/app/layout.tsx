@@ -19,8 +19,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Aura Luxe Perfumes | Exquisite Fragrances',
-  description: 'Experience the essence of luxury with Aura Luxe Perfumes. Handcrafted fragrances that evoke sophistication, elegance, and timeless allure. Find your signature scent.',
+  title: "Aura Luxe Perfumes",
+  description: "Experience the essence of luxury with Aura Luxe Perfumes. Handcrafted fragrances that evoke sophistication, elegance, and timeless allure. Find your signature scent.",
 };
 
 export default function RootLayout({
